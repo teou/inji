@@ -51,3 +51,7 @@ func main() {
 }
 
 ```
+
+## License
+
+The [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) covers material that teou owns or has permission to relicense. Third-party contributions retain their existing terms unless the relevant rights holders agree to relicense them. Copies already distributed under the [original MIT license](LICENSE-MIT) remain available under that license.
